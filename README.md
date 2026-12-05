@@ -6,7 +6,7 @@
 [![EUR/USD published by the ECB](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fallratestoday.com%2Fapi%2Fopen%2Fcentral-bank%2Fecb%3Fsource%3DEUR%26target%3DUSD&query=%24.rate&label=EUR%2FUSD%20published%20by%20ECB&color=0A7E8C&cacheSeconds=3600)](https://allratestoday.com/central-bank-rates-api/ecb/)
 [![Powered by AllRatesToday](https://img.shields.io/badge/Powered%20by-AllRatesToday-orange.svg)](https://allratestoday.com/central-bank-rates-api/)
 
-**Apex classes that load the official exchange rate table of a central bank or tax authority (the ECB, Federal Reserve, Bank of England, RBI, HMRC and 170+ more) from the [AllRatesToday Central Bank Exchange Rate API](https://allratestoday.com/central-bank-rates-api/) into Salesforce multi-currency: dated exchange rates (`DatedConversionRate`) or static conversion rates (`CurrencyType`), on a schedule or for a historical date range.**
+**Apex classes that load the official exchange rate table of a central bank or [tax authority](https://allratestoday.com/tax-authority-rates-api/) (the ECB, Federal Reserve, Bank of England, RBI, HMRC and 170+ more) from the [AllRatesToday Central Bank Exchange Rate API](https://allratestoday.com/central-bank-rates-api/) into Salesforce multi-currency: dated exchange rates (`DatedConversionRate`) or static conversion rates (`CurrencyType`), on a schedule or for a historical date range.**
 
 Full guide: **[allratestoday.com/docs/integrations/salesforce/](https://allratestoday.com/docs/integrations/salesforce/)**
 
